@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<!--
+Student Name: Ilka Chavez
+File Name: index.html
+Date: 10/25/2026
+Chapter: 2
+Updated for Chapter 11: 12/06/2026
+Assignment: Consider Your Turn 1
+-->
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=B612&amp;display=swap" rel="stylesheet">
+    <title>Ilka Chavez | Software Development Portfolio</title>
+    <meta name="description" content="Explore Ilka Chavez’s software development portfolio, including Kotlin projects, SQL skills, web design coursework, and programming experience.">
+</head>
+
+<body>
+
+    <header>
+        <h1>Ilka Chavez</h1>
+        <figure class="profile-figure">
+            <figcaption>Learning. Creating. Growing. &#10024;</figcaption>
+            <img src="images/ilka-chavez.jpg" alt="Photo of Ilka Chavez" class="rounded-image">
+        </figure>
+    </header>
+
+    <nav class="portfolio-nav">
+        <!-- Chapter 10: Mobile hamburger menu -->
+        <button type="button" class="menu-icon" aria-label="Toggle navigation" aria-controls="menu-links" aria-expanded="false">&#9776;</button>
+        <ul id="menu-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="index.html#projects">Projects</a></li>
+            <li><a href="index.html#skills">Skills</a></li>
+            <li><a href="journey.html">Learning Journey</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <!-- Chapter 6: Show the appropriate navigation tip for each viewport -->
+        <p class="mobile-only viewport-note">Tap a link to explore my portfolio.</p>
+        <p class="tablet-desktop-only viewport-note">Explore my portfolio using the navigation links above.</p>
+    </nav>
+
+    <!-- Use the main area to add webpage content -->
+    <main>
+        <section class="portfolio-section">
+            <h2>Welcome to My Portfolio!</h2>
+            <p>
+                Hello! My name is Ilka Chavez. I am a
+                software development student learning
+                new programming skills.
+            </p>
+        </section>
+
+        <section class="portfolio-section">
+            <h2>About Me</h2>
+            <p>
+                I enjoy learning new things, being creative,
+                and exploring technology. I am currently
+                building my skills in software development.
+            </p>
+        </section>
+
+        <section class="portfolio-section">
+            <h2 id="projects">My Projects</h2>
+            <p>
+                This section will include class assignments
+                and programming projects as I continue
+                learning and gaining experience.
+            </p>
+
+            <article class="project-entry">
+                <h3>Movie Rating Checker - Kotlin</h3>
+                <p>
+                    For my programming class, I created a Kotlin
+                    program that asks users for their name, age,
+                    and a movie rating. The program uses conditional
+                    statements to check movie age requirements
+                    and explains whether parental guidance is needed.
+                </p>
+                <p>
+                    <strong>Skills Used:</strong> Kotlin, variables,
+                    user input, conditional statements, and string functions.
+                </p>
+                <p>
+                    <a href="projects/MovieRatingChecker.kt" download>
+                        Download My Kotlin Project
+                    </a>
+                </p>
+            </article>
+        </section>
+
+        <section class="portfolio-section">
+            <h2 id="skills">Skills I'm Learning</h2>
+            <p>
+                I am learning Kotlin, SQL,
+                HTML, and CSS.
+            </p>
+
+            <!-- Chapter 8: Technology proficiency table; visible on all screen sizes -->
+            <div class="skills-table-wrap" role="region" aria-label="Technology skills table" tabindex="0">
+                <table class="skills-table">
+                    <caption>Technology Skills I'm Practicing</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Technology</th>
+                            <th scope="col">What I'm Practicing</th>
+                            <th scope="col">Example</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Kotlin</th>
+                            <td>Variables and conditionals</td>
+                            <td>Movie Rating Checker</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">SQL</th>
+                            <td>Selecting and filtering data</td>
+                            <td>Class queries</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">HTML</th>
+                            <td>Semantic webpage structure</td>
+                            <td>Portfolio pages</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">CSS</th>
+                            <td>Responsive layouts and media queries</td>
+                            <td>Portfolio styles</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="portfolio-section">
+            <h2>Contact</h2>
+            <p>
+                I will add my professional contact
+                information here in the future.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ilka Chavez. All Rights Reserved.</p>
+        <p>Student Email: <a href="mailto:e2700800@student.dcccd.edu">e2700800@student.dcccd.edu</a></p>
+        <!-- Chapter 11: Social media link -->
+        <div class="social-media">
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                <img src="images/github-mark.svg" alt="Visit GitHub" class="social-icon">
+            </a>
+        </div>
+    </footer>
+
+    <script src="scripts/script.js"></script>
+
+</body>
+</html>

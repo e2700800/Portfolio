@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<!--
+Student Name: Ilka Chavez
+File Name: journey.html
+Date: 11/14/2026
+Chapter: 7
+Assignment: Improving the Design of Your Personal Portfolio Website
+-->
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=B612&amp;display=swap" rel="stylesheet">
+    <title>Learning Journey | Ilka Chavez Portfolio</title>
+    <meta name="description" content="Follow Ilka Chavez’s learning journey through HTML, CSS, Kotlin, and SQL, including an audio introduction and future learning goals.">
+</head>
+
+<body>
+
+    <header>
+        <h1>Ilka Chavez</h1>
+        <figure class="profile-figure">
+            <figcaption>Learning. Creating. Growing. &#10024;</figcaption>
+            <img src="images/ilka-chavez.jpg" alt="Photo of Ilka Chavez" class="rounded-image">
+        </figure>
+    </header>
+
+    <nav class="portfolio-nav">
+        <!-- Chapter 10: Mobile hamburger menu -->
+        <button type="button" class="menu-icon" aria-label="Toggle navigation" aria-controls="menu-links" aria-expanded="false">&#9776;</button>
+        <ul id="menu-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="index.html#projects">Projects</a></li>
+            <li><a href="index.html#skills">Skills</a></li>
+            <li><a href="journey.html">Learning Journey</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <!-- Chapter 6: Show the appropriate navigation tip for each viewport -->
+        <p class="mobile-only viewport-note">Tap a link to explore my portfolio.</p>
+        <p class="tablet-desktop-only viewport-note">Explore my portfolio using the navigation links above.</p>
+    </nav>
+
+    <!-- Use the main area to add webpage content -->
+    <main>
+        <section aria-labelledby="journey-title">
+            <h2 id="journey-title">My Learning Journey</h2>
+            <p>
+                I am exploring software development by learning new skills
+                and putting them into practice. Here are some of the skills
+                I have been working on.
+            </p>
+
+            <!-- Chapter 9: Audio player with two formats and fallback content -->
+            <section class="journey-audio" aria-labelledby="audio-title">
+                <h3 id="audio-title">Portfolio Audio</h3>
+                <p>Listen to a short original instrumental clip.</p>
+                <audio controls preload="metadata">
+                    <source src="media/portfolio-audio.mp3" type="audio/mpeg">
+                    <source src="media/portfolio-audio.ogg" type="audio/ogg">
+                    Your browser does not support the audio element.
+                    <a href="media/portfolio-audio.mp3" download>Download the audio file</a>.
+                </audio>
+            </section>
+
+            <div class="journey-grid">
+                <article class="journey-card">
+                    <h3>HTML</h3>
+                    <p>
+                        I started by learning how to structure webpages using
+                        headings, paragraphs, links, images, and semantic elements.
+                    </p>
+                </article>
+
+                <article class="journey-card">
+                    <h3>CSS</h3>
+                    <p>
+                        I have been practicing colors, fonts, responsive layouts,
+                        media queries, and CSS Grid to improve website designs.
+                    </p>
+                </article>
+
+                <article class="journey-card">
+                    <h3>Kotlin</h3>
+                    <p>
+                        I am learning programming fundamentals like variables,
+                        user input, and conditional statements through class projects.
+                    </p>
+                </article>
+
+                <article class="journey-card">
+                    <h3>SQL</h3>
+                    <p>
+                        I am learning to work with databases by writing SQL queries
+                        and practicing how to retrieve information from tables.
+                    </p>
+                </article>
+            </div>
+        </section>
+
+        <aside class="journey-next" aria-labelledby="next-title">
+            <h2 id="next-title">What's Next?</h2>
+            <p>
+                I want to keep practicing, build more projects, and continue
+                improving my problem-solving and software development skills.
+            </p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ilka Chavez. All Rights Reserved.</p>
+        <p>Student Email: <a href="mailto:e2700800@student.dcccd.edu">e2700800@student.dcccd.edu</a></p>
+        <!-- Chapter 11: Social media link -->
+        <div class="social-media">
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                <img src="images/github-mark.svg" alt="Visit GitHub" class="social-icon">
+            </a>
+        </div>
+    </footer>
+
+    <script src="scripts/script.js"></script>
+
+</body>
+</html>

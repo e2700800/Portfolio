@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<!--
+Student Name: Ilka Chavez
+File Name: contact.html
+Date: 10/27/2026
+Chapter: 3
+Updated for Chapter 11: 12/06/2026
+Assignment: Consider Your Turn 1
+-->
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=B612&amp;display=swap" rel="stylesheet">
+    <title>Contact Ilka Chavez | Portfolio</title>
+    <meta name="description" content="Find contact information for Ilka Chavez, a Dallas College software development student, and explore ways to get in touch.">
+</head>
+
+<body>
+
+    <header>
+        <h1>Ilka Chavez</h1>
+        <figure class="profile-figure">
+            <figcaption>Learning. Creating. Growing. &#10024;</figcaption>
+            <img src="images/ilka-chavez.jpg" alt="Photo of Ilka Chavez" class="rounded-image">
+        </figure>
+    </header>
+
+    <nav class="portfolio-nav">
+        <!-- Chapter 10: Mobile hamburger menu -->
+        <button type="button" class="menu-icon" aria-label="Toggle navigation" aria-controls="menu-links" aria-expanded="false">&#9776;</button>
+        <ul id="menu-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="index.html#projects">Projects</a></li>
+            <li><a href="index.html#skills">Skills</a></li>
+            <li><a href="journey.html">Learning Journey</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <!-- Chapter 6: Show the appropriate navigation tip for each viewport -->
+        <p class="mobile-only viewport-note">Tap a link to explore my portfolio.</p>
+        <p class="tablet-desktop-only viewport-note">Explore my portfolio using the navigation links above.</p>
+    </nav>
+
+    <!-- Use the main area to add webpage content -->
+    <main>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>
+                Student Email:
+                <a href="mailto:e2700800@student.dcccd.edu">e2700800@student.dcccd.edu</a>
+            </p>
+            <h2>My College</h2>
+            <p>Dallas College Richland Campus</p>
+            <p>12800 Abrams Road, Dallas, TX 75243</p>
+            <iframe
+                title="Map of Dallas College Richland Campus"
+                src="https://www.google.com/maps?q=Dallas+College+Richland+Campus%2C+12800+Abrams+Road%2C+Dallas%2C+TX+75243&amp;output=embed"
+                width="450"
+                height="300"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+        </section>
+
+        <!-- Chapter 8: Contact form with five controls, including Submit -->
+        <section class="contact-form-section" aria-labelledby="contact-form-title">
+            <h2 id="contact-form-title">Send a Message</h2>
+            <form class="contact-form" action="mailto:e2700800@student.dcccd.edu" method="post" enctype="text/plain">
+                <div class="form-fields">
+                    <div class="form-field">
+                        <label for="visitor-name">Your Name</label>
+                        <input type="text" id="visitor-name" name="name" autocomplete="name" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="visitor-email">Your Email</label>
+                        <input type="email" id="visitor-email" name="email" autocomplete="email" required>
+                    </div>
+                </div>
+
+                <div class="form-field">
+                    <label for="message-topic">Topic</label>
+                    <select id="message-topic" name="topic" required>
+                        <option value="" disabled selected>Select a topic</option>
+                        <option value="portfolio">Portfolio Question</option>
+                        <option value="project">Project Question</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-field">
+                    <label for="visitor-message">Message</label>
+                    <textarea id="visitor-message" name="message" rows="5" required></textarea>
+                </div>
+
+                <button type="submit">Submit</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ilka Chavez. All Rights Reserved.</p>
+        <p>Student Email: <a href="mailto:e2700800@student.dcccd.edu">e2700800@student.dcccd.edu</a></p>
+        <!-- Chapter 11: Social media link -->
+        <div class="social-media">
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer">
+                <img src="images/github-mark.svg" alt="Visit GitHub" class="social-icon">
+            </a>
+        </div>
+    </footer>
+
+    <script src="scripts/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,552 @@
+/*
+Author: Ilka Chavez
+Date: 10/29/2026
+Updated for Chapter 6: 11/08/2026
+Updated for Chapter 7: 11/14/2026
+File Name: styles.css
+*/
+
+/* CSS Reset */
+body, header, nav, main, footer, article, section, aside, figure, figcaption, h1, h2, h3, p, ul, li, img, a {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+/* Style rules for body */
+body {
+    background-color: #f6f6f9;
+    color: #27365b;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Keep the Google Map within the mobile viewport */
+iframe {
+    max-width: 100%;
+}
+
+a {
+    color: #9a315f;
+    text-decoration: none;
+}
+
+/* Style rules for header */
+header {
+    background: linear-gradient(120deg, #fff1f5, #fff6f8);
+    color: #223050;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+header h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 2.5rem;
+}
+
+header figcaption {
+    font-size: 1.2rem;
+    font-weight: normal;
+    color: #a83e72;
+    margin-top: 0.5rem;
+}
+
+/* Unused style rule commented out
+#profile-photo {
+    width: 200px;
+    margin: 1.25rem auto 0;
+    border-radius: 50%;
+}
+*/
+
+.rounded-image {
+    width: 200px;
+    margin: 1.25rem auto 0;
+    border-radius: 12px;
+}
+
+/* Style rules for navigation */
+nav {
+    background-color: #ffffff;
+}
+
+.portfolio-nav {
+    font-family: 'B612', Arial, sans-serif;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.5rem;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav a {
+    display: block;
+    color: #27365b;
+    padding: 0.6rem 0.9rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: #fff1f5;
+    color: #9a315f;
+}
+
+a:focus-visible {
+    outline: 3px solid #f0c850;
+    outline-offset: 2px;
+}
+
+/* Style rules for main */
+main {
+    max-width: 900px;
+    margin: 1.5rem auto;
+    padding: 2rem;
+    background-color: #ffffff;
+}
+
+main h2 {
+    color: #223050;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+main p {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+/* Unused style rule commented out
+.intro {
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+*/
+
+/* Allow long email links to wrap on mobile */
+main a, footer a {
+    overflow-wrap: anywhere;
+}
+
+/* Style rules for footer */
+footer {
+    background-color: #fff8fa;
+    color: #40506d;
+    text-align: center;
+    padding: 1.5rem 1rem;
+}
+
+footer p {
+    margin: 0.4rem 0;
+}
+
+footer a {
+    color: #9a315f;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Chapter 6: Viewport-specific navigation content */
+.viewport-note {
+    color: #40506d;
+    font-size: 0.8rem;
+    text-align: center;
+    padding: 0 1rem 0.7rem;
+}
+
+/* Mobile-specific content is visible on small screens */
+.mobile-only {
+    display: block;
+}
+
+/* Tablet/desktop-specific content starts hidden on mobile */
+.tablet-desktop-only {
+    display: none;
+}
+
+/* Media Query for Mobile Viewport */
+@media (max-width: 600px) {
+    main {
+        margin: 1rem;
+        padding: 1.25rem;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+}
+
+/* Media Query for Tablet Viewport (601px–1023px) */
+@media screen and (min-width: 601px) and (max-width: 1023px) {
+    /* Hide the mobile tip and show the tablet/desktop tip */
+    .mobile-only {
+        display: none;
+    }
+
+    .tablet-desktop-only {
+        display: block;
+    }
+
+    header {
+        padding: 2.5rem 1rem;
+    }
+
+    .rounded-image {
+        width: 230px;
+    }
+
+    nav ul {
+        gap: 1rem;
+    }
+
+    nav a {
+        padding: 0.75rem 1.15rem;
+    }
+
+    main {
+        max-width: 850px;
+        margin: 2rem auto;
+        padding: 2.5rem;
+    }
+}
+
+/* Media Query for Desktop Viewport (1024px and wider) */
+@media screen and (min-width: 1024px) {
+    /* Hide the mobile tip and show the tablet/desktop tip */
+    .mobile-only {
+        display: none;
+    }
+
+    .tablet-desktop-only {
+        display: block;
+    }
+
+    header {
+        padding: 3rem 1rem;
+    }
+
+    .rounded-image {
+        width: 250px;
+    }
+
+    nav ul {
+        gap: 1.5rem;
+    }
+
+    nav a {
+        padding: 0.9rem 1.4rem;
+    }
+
+    main {
+        max-width: 1050px;
+        margin: 2.5rem auto;
+        padding: 3rem;
+    }
+
+    main h2 {
+        font-size: 1.65rem;
+    }
+
+    /* Dynamic pseudo-class: hover feedback for desktop navigation */
+    nav a:hover {
+        background-color: #fff1f5;
+        color: #9a315f;
+        box-shadow: inset 0 -3px 0 #a83e72;
+    }
+}
+
+/* Chapter 7: CSS Grid for the Learning Journey page */
+.journey-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin: 1rem 0 1.5rem;
+}
+
+/* Box shadow keeps the original pink-and-navy palette */
+.journey-card {
+    background-color: #fff8fa;
+    border: 1px solid #f1e2e9;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(34, 48, 80, 0.12);
+    padding: 1.25rem;
+    min-width: 0;
+}
+
+.journey-card h3 {
+    color: #223050;
+    font-size: 1.15rem;
+    margin-top: 1.33em;
+    margin-bottom: 0.75rem;
+}
+
+.journey-card p {
+    margin-bottom: 0;
+}
+
+.journey-next {
+    border-left: 4px solid #a83e72;
+    background-color: #fff8fa;
+    padding: 1rem 1.25rem;
+}
+
+.journey-next p {
+    margin-bottom: 0;
+}
+
+/* Chapter 7: CSS Grid changes with the viewport */
+@media screen and (min-width: 601px) {
+    .journey-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media screen and (min-width: 1200px) {
+    .journey-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+/* Keep the Kotlin project heading's original visual styling after semantic heading correction */
+.project-entry h3 {
+    font-size: 1rem;
+    font-weight: bold;
+    margin: 1.33em 0;
+}
+
+/* Chapter 8: Show the skills table on mobile, with horizontal scrolling if needed */
+.skills-table-wrap {
+    max-width: 100%;
+    overflow-x: auto;
+    margin: 1rem 0 1.5rem;
+}
+
+.skills-table {
+    width: 100%;
+    min-width: 510px;
+    border-collapse: collapse;
+    color: #27365b;
+}
+
+.skills-table caption {
+    color: #223050;
+    font-weight: bold;
+    text-align: left;
+    margin-bottom: 0.5rem;
+}
+
+.skills-table th,
+.skills-table td {
+    border: 1px solid #40506d;
+    padding: 0.6rem;
+    text-align: left;
+    vertical-align: top;
+}
+
+.skills-table thead th {
+    background-color: #fff1f5;
+    color: #223050;
+}
+
+/* Chapter 8: Mobile-first contact form styles */
+.contact-form-section {
+    margin-top: 2rem;
+}
+
+.contact-form {
+    max-width: 100%;
+}
+
+.form-fields {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.form-field {
+    margin-bottom: 1rem;
+}
+
+.form-field label {
+    display: block;
+    margin-bottom: 0.35rem;
+    color: #223050;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: 0.65rem;
+    border: 1px solid #40506d;
+    border-radius: 4px;
+    background-color: #ffffff;
+    color: #27365b;
+    font: inherit;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    padding: 0.7rem 1.4rem;
+    border: 0;
+    border-radius: 4px;
+    background-color: #a83e72;
+    color: #ffffff;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #9a315f;
+}
+
+.contact-form input:focus-visible,
+.contact-form select:focus-visible,
+.contact-form textarea:focus-visible,
+.contact-form button:focus-visible {
+    outline: 3px solid #f0c850;
+    outline-offset: 2px;
+}
+
+/* Chapter 8: Tablet table spacing and two-column form fields */
+@media screen and (min-width: 601px) and (max-width: 1023px) {
+    .skills-table th,
+    .skills-table td {
+        padding: 0.8rem;
+    }
+
+    .contact-form {
+        max-width: 700px;
+    }
+
+    .form-fields {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Chapter 8: Desktop table spacing and two-column form fields */
+@media screen and (min-width: 1024px) {
+    .skills-table th,
+    .skills-table td {
+        padding: 1rem;
+    }
+
+    .contact-form {
+        max-width: 800px;
+    }
+
+    .form-fields {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Chapter 9: Keep the new audio player inside smaller screens */
+.journey-audio {
+    margin: 1.5rem 0;
+}
+
+.journey-audio audio {
+    display: block;
+    max-width: 100%;
+}
+
+
+/* Chapter 10: Hamburger menu and transform effect */
+.menu-icon {
+    display: none;
+    background-color: #ffffff;
+    color: #27365b;
+    border: 0;
+    font-size: 2rem;
+    padding: 0.5rem 1rem;
+    margin: 0 auto;
+    cursor: pointer;
+}
+
+.menu-icon:focus-visible {
+    outline: 3px solid #f0c850;
+    outline-offset: 2px;
+}
+
+@media screen and (max-width: 600px) {
+    .menu-ready .menu-icon {
+        display: block;
+    }
+
+    .menu-ready #menu-links {
+        display: none;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .menu-ready #menu-links.menu-open {
+        display: flex;
+    }
+}
+
+/* Move navigation links slightly when hovered or focused */
+.portfolio-nav a:hover,
+.portfolio-nav a:focus-visible {
+    transform: translateY(-3px);
+}
+
+
+/* Chapter 11: Social media icon for mobile, tablet, and desktop */
+.social-media {
+    margin-top: 1rem;
+    text-align: center;
+}
+
+.social-media a {
+    display: inline-block;
+    padding: 12px;
+}
+
+.social-icon {
+    width: 32px;
+    height: auto;
+    margin: 0 auto;
+}
+
+.social-media a:focus-visible {
+    outline: 2px solid #27365b;
+    outline-offset: 2px;
+}
+
+/* Tablet viewport */
+@media screen and (min-width: 601px) and (max-width: 1023px) {
+    .social-icon {
+        width: 40px;
+    }
+}
+
+/* Desktop viewport */
+@media screen and (min-width: 1024px) {
+    .social-icon {
+        width: 48px;
+    }
+}
